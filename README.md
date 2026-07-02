@@ -1,0 +1,2 @@
+# TABLERO-VISUAL---LAVANDERIA
+Prueba piloto
